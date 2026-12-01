@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <!-- kein versehentliches Zoomen auf dem iPad/Handy -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0284c7" />
+  <!-- Sicherheit: nur eigene Dateien laden, keine externen Skripte/Bilder, keine Inline-Skripte -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>Musik Kurs 5–10 – Lern-App (KGS Niedersachsen)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E🧪%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <!-- wird von app.js gerendert -->
+    <p class="loading">Lade Musik-App …</p>
+  </main>
+  <noscript>
+    <p style="text-align:center;padding:2rem">Diese App braucht JavaScript. Bitte aktiviere es in den Safari-Einstellungen.</p>
+  </noscript>
+  <script src="topics.js"></script>
+  <script src="topics2.js"></script>
+  <script src="topics3.js"></script>
+  <script src="media.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
